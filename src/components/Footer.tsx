@@ -4,5 +4,9 @@
 export default function Footer() {
     // TODO: skapa en variabel ar här (en vanlig JavaScript-rad)
 
-    return <div>Footer kommer här</div>
+    return (
+        <footer className="footer">
+            <p>© {new Date().getFullYear()} Prylbanken</p>
+        </footer>
+    )
 }
