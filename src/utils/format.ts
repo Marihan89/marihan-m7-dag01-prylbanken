@@ -3,6 +3,6 @@
 // Tips: pris: number betyder att bara tal får skickas in. : string betyder att funktionen ger tillbaka text.
 // Tips: (4200).toLocaleString("sv-SE") ger "4 200" (mellanrum mellan tusentalen).
 export function formatPris(pris: number): string {
-  // TODO: byt ut raden nedan mot en template literal som ger t.ex. "4 200 kr"
-  return "";
+    // TODO: byt ut raden nedan mot en template literal som ger t.ex. "4 200 kr"
+    return ''
 }

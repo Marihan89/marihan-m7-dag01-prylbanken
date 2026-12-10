@@ -5,5 +5,5 @@
 // Glöm inte att importera PrylKort:
 // import PrylKort from "./PrylKort.tsx";
 export default function Prylar() {
-  return <div>Prylar kommer här</div>;
+    return <div>Prylar kommer här</div>
 }

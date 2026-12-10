@@ -5,5 +5,5 @@
 //   <Footer />
 // En komponent får bara returnera ETT rotelement. Använd ett fragment <> ... </> som rot.
 export default function App() {
-  return <div>App kommer här</div>;
+    return <div>App kommer här</div>
 }

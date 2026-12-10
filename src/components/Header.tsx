@@ -7,5 +7,5 @@
 //   - en <nav aria-label="Huvudmeny"> med tre länkar: Start (#start), Prylar (#prylar), Om oss (#om-oss)
 // Kom ihåg: className (inte class), och bara ETT rotelement.
 export default function Header() {
-  return <div>Header kommer här</div>;
+    return <div>Header kommer här</div>
 }

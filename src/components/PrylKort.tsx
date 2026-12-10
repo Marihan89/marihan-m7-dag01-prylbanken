@@ -7,5 +7,5 @@
 // Glöm inte att importera formatPris:
 // import { formatPris } from "../utils/format.ts";
 export default function PrylKort() {
-  return <div>Kort kommer här</div>;
+    return <div>Kort kommer här</div>
 }

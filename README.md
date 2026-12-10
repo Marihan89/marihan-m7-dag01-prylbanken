@@ -39,3 +39,47 @@ Från start: 23 av 25 tester är röda. Två bonustester är redan gröna, för 
 ## Inlämning
 
 Lägg koden på GitHub (din fork) och svara på dagens Forms med länk och reflektion. Skicka bara in när `npm test` är grön eller när du har kommit så långt du hinner.
+
+---
+
+# Gadget Bank · Day 1 (start)
+
+You are building **Gadget Bank**, a site where neighbors borrow gadgets from each other. During the module, the same case grows day by day. Every day you get a new repo that starts where yesterday's answer left off.
+
+Day 1: React components, JSX and TypeScript.
+
+## Get started
+
+```bash
+npm install
+npm run dev # starts the page at http://localhost:5173
+```
+
+In a second terminal:
+
+```bash
+npm test # runs all tests once
+npm run test:watch # reruns the tests every time you save (tip: leave it running)
+npm run typecheck # lets TypeScript check for errors in the entire project
+```
+
+## How to work
+
+1. Start in `src/utils/format.ts` (step 1). Read the comment, do the task, run `npm test`.
+2. Continue in order: `Header.tsx` (2) → `Footer.tsx` (3) → `GrillKort.tsx` (4) → `Grillar.tsx` (5) → `App.tsx` (6).
+3. Each file has a TASK comment at the top. Remove `<div>… comes here</div>` and build as described.
+4. Goal: **all tests green** and the page looks like Grylbanken in the browser.
+5. Bonus: `src/bonus/Trasig.tsx` has five small errors. Find and fix them.
+
+From the start: 23 out of 25 tests are red. Two bonus tests are already green, because React tolerates `class` in the browser. But `npm run typecheck` shows that it is still wrong.
+
+## Rules
+
+- Component names start with a capital letter.
+- `className`, not `class`. `htmlFor`, not `for`.
+- Only one root element per component. Use `<>…</>` if necessary.
+- Do not write in `*.test.tsx`. The tests are the answer to what should be correct.
+
+## Submission
+
+Put the code on GitHub (your fork) and answer today's Forms with a link and reflection. Only submit when `npm test` is green or when you have gotten as far as you can.
